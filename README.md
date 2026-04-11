@@ -8,7 +8,7 @@ JavaScript developer building interactive tools and game systems.
 
 🔹 **Tower of Veldara**  
 Roguelike combat prototype with a dynamic stagger/chain system  
-https://github.com/OrlandoAviles/tower-of-veldara
+https://github.com/orlando-aviles/tower-of-veldara
 
 🔹 **Focus Ledger**  
 Productivity dashboard for tracking focus sessions  
