@@ -10,14 +10,8 @@ JavaScript developer building interactive tools and game systems.
 Roguelike combat prototype with a dynamic stagger/chain system  
 https://github.com/orlando-aviles/tower-of-veldara
 
-🔹 **Focus Ledger**  
-Productivity dashboard for tracking focus sessions  
-
-🔹 **Pixel Sprite Editor** *(in progress rebuild)*  
+🔹 **Px Pixel Editor**  
 Browser-based pixel art tool  
-
-🔹 **Sequencer**  
-Web-based music sequencer experiment  
 
 ---
 
